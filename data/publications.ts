@@ -3,6 +3,16 @@ export type Pub = {year:number; category:PubCategory; subtype:string; title:stri
 export const publications: Pub[] = [
   {
     year: 2026,
+    category: "Journal",
+    subtype: "Journal Article",
+    title: "A Real-World Grounded Usability Evaluation of VR Interaction Techniques Across Discrete, Spatial, and Continuous Tasks",
+    authors: "Jeong Hyeon Lee, Minwoo Kim, Kangsoo Kim, Sukwon Lee, Hyeon Seo, and Changgu Kang",
+    venue: "Sensors, vol. 26, no. 21, p. 6913, 2026.",
+    doi: "https://doi.org/10.3390/s26216913",
+    image: "/assets/publications/Lee2026arw.webp"
+  },
+  {
+    year: 2026,
     category: "Conference",
     subtype: "Conference Paper",
     title: "Authentication-Style Enrollment for Personalized Facial Emotion Recognition Under Head-Mounted Display Occlusion",
