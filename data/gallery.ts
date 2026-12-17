@@ -2,6 +2,7 @@ export type GalleryTag = 'Research' | 'Events' | 'People' | 'Awards' | 'Talks' |
 export type GalleryItem = { date:string; year:number; tags:GalleryTag[]; title:string; images:string[] };
 export const galleryTags: GalleryTag[] = ['Research','Events','People','Awards','Talks','Visits','Social'];
 export const galleryItems: GalleryItem[] = [
+  {date:'2026-12-11', year:2026, tags:['People'], title:'Jessica\'s MSc Thesis Exam', images:['/assets/gallery/2026/20261211_01.webp', '/assets/gallery/2026/20261211_02.webp']},
   {date:'2026-12-03', year:2026, tags:['Social'], title:'HXIL Social Lunch', images:['/assets/gallery/2026/20261203.webp']},
   {date:'2026-11-17', year:2026, tags:['Talks'], title:'Taeyeon and MJ presenting our papers @ VRST 2026', images:['/assets/gallery/2026/20261117_01.webp', '/assets/gallery/2026/20261117_02.webp', '/assets/gallery/2026/20261117_03.webp']},
   {date:'2026-10-09', year:2026, tags:['Events'], title:'HXIL group photos @ ISMAR 2026', images:['/assets/gallery/2026/20261005_01.webp', '/assets/gallery/2026/20261008.webp', '/assets/gallery/2026/20261009_03.webp']},
