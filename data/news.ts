@@ -1,6 +1,8 @@
 export type NewsCategory = 'Research' | 'Events' | 'People' | 'Awards' | 'Talks' | 'Visits' | 'Social';
 export type NewsItem = { date:string; year:number; category:NewsCategory; title:string };
 export const newsItems: NewsItem[] = [
+  {date:'2026-12-15', year:2026, category:'Awards', title:'Jessica received the 2026 BME Graduate Program Research Excellence Award!'},
+  {date:'2026-12-11', year:2026, category:'People', title:'Jessica successfully defended her MSc thesis!'},
   {date:'2026-11-17', year:2026, category:'Talks', title:'Taeyeon and MJ presented our papers at ACM VRST 2026 in Sendai, Japan.'},
   {date:'2026-11-04', year:2026, category:'Visits', title:'IMPACT Cluster Lab Tour – Lufthansa Technik Canada (LTCA).'},
   {date:'2026-10-11', year:2026, category:'Talks', title:'Ahmad and Chuyang presented two poster papers at ACM SUI 2026.'},
