@@ -309,12 +309,12 @@ export const publications: Pub[] = [
     image: "/assets/publications/Ehrler2026ooa.webp"
   },
   {
-    year: 2025,
+    year: 2026,
     category: "Journal",
     subtype: "Journal Article",
     title: "Enhancing Perceived Empathy in Empathic Mixed Reality Agents via Context-Aware Adaptation",
     authors: "Zhuang Chang, Dominik Hirschberg, Kunal Gupta, Mehak Sharma, Kangsoo Kim, Huidong Bai, Li Shao, and Mark Billinghurst",
-    venue: "IEEE Transactions on Visualization and Computer Graphics (TVCG), vol. 32, no. 2, pp. 1569–1581, 2025.",
+    venue: "IEEE Transactions on Visualization and Computer Graphics (TVCG), vol. 32, no. 2, pp. 1569–1581, 2026.",
     doi: "https://doi.org/10.1109/TVCG.2025.3646601",
     image: "/assets/publications/Chang2025epe.webp"
   },
