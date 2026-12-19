@@ -115,7 +115,7 @@ export const alumni: Member[] = [
   ]},
   {name:'Kanchan Shrestha', role:'Summer B.Sc. Student', period:'2022.05–2022.08', group:'Alumni', affiliation:"Queen's University · NSERC USRA", image:'/assets/team/KanchanSHRESTHA.png', email:'19ks62[at]queensu[dot]ca', links:[
     {label:'LinkedIn',url:'https://www.linkedin.com/in/kanshres/'},
-  ]}
+  ]},
   {name:'Jason Nguyen', role:'Summer B.Sc. Student · ESE', period:'2022.05–2022.08', group:'Alumni', image:'/assets/team/JasonNGUYEN.png', email:'jason.nguyen2[at]ucalgary[dot]ca', links:[
     {label:'LinkedIn',url:'https://www.linkedin.com/in/jjasonn-nguyen/'},
   ]}
