@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { publications } from '@/data/publications';
 import { newsItems } from '@/data/news';
 import HomeHero from '@/components/HomeHero';
+import YearReviewFeature from '@/components/YearReviewFeature';
 import InsideHXIL from '@/components/InsideHXIL';
 import {galleryItems} from '@/data/gallery';
 import {pressItems} from '@/data/press';
@@ -23,6 +24,7 @@ export default function Home(){
   ].sort((a,b)=>b.date.localeCompare(a.date));
   return <>
     <HomeHero />
+    <YearReviewFeature />
 
     <section className="home-section home-updates home-updates-minimal">
       <div className="wrap home-update-grid">

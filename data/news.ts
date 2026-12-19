@@ -1,6 +1,7 @@
 export type NewsCategory = 'Research' | 'Events' | 'People' | 'Awards' | 'Talks' | 'Visits' | 'Social';
-export type NewsItem = { date:string; year:number; category:NewsCategory; title:string };
+export type NewsItem = { date:string; year:number; category:NewsCategory; title:string; link?:string };
 export const newsItems: NewsItem[] = [
+  {date:'2026-12-19', year:2026, category:'Research', title:'Annual Report: Five Years of HXIL – 2026 Year in Review', link:'/news/2026-year-in-review/'},
   {date:'2026-12-15', year:2026, category:'Awards', title:'Jessica received the 2026 BME Graduate Program Research Excellence Award!'},
   {date:'2026-12-11', year:2026, category:'People', title:'Jessica successfully defended her MSc thesis!'},
   {date:'2026-11-17', year:2026, category:'Talks', title:'Taeyeon and MJ presented our papers at ACM VRST 2026 in Sendai, Japan.'},

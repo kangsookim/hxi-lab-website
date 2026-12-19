@@ -1,5 +1,6 @@
 'use client';
 import {useMemo,useState} from 'react';
+import Link from 'next/link';
 import {newsItems} from '@/data/news';
 
 const categories = ['All','Research','Events','People','Awards','Talks','Visits','Social'] as const;
@@ -18,7 +19,7 @@ export default function NewsExplorer(){
     <div className="news-year-groups">{groups.map(g=><section className="news-year-group" key={g.year}>
       <div className="news-year-heading"><h2>{g.year}</h2><span>{g.items.length} updates</span></div>
       <div className="news-list">{g.items.map((n,i)=><article className="news-item" key={n.date+n.title+i}>
-        <div><span className="news-tag">{n.category}</span><time>{n.date}</time></div><h3>{n.title}</h3>
+        <div><span className="news-tag">{n.category}</span><time>{n.date}</time></div><h3>{n.link ? <Link href={n.link} style={{textDecoration:'underline',textUnderlineOffset:'0.18em'}}>{n.title}</Link> : n.title}</h3>
       </article>)}</div>
     </section>)}</div>
   </>;
