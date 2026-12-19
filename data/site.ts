@@ -58,7 +58,9 @@ export const alumni: Member[] = [
   {name:'Aser Ghobara', role:'B.Sc. Student · ESE', period:'2025.09–2026.06', group:'Alumni', image:'/assets/team/AserGHOBARA.png', email:'aser.ghobara[at]ucalgary[dot]ca', links:[
     {label:'LinkedIn',url:'https://www.linkedin.com/in/aser-ghobara/'}
   ]},
-  {name:'Magdy Hafez', role:'B.Sc. Student · ESE', period:'2026.02–2026.06', group:'Alumni', image:'/assets/team/MagdyHAFEZ.png', email:'magdy.hafez9123[at]gmail[dot]com'},
+  {name:'Magdy Hafez', role:'B.Sc. Student · ESE', period:'2026.02–2026.06', group:'Alumni', image:'/assets/team/MagdyHAFEZ.png', email:'magdy.hafez9123[at]gmail[dot]com', links:[
+    {label:'LinkedIn',url:'https://www.linkedin.com/in/magdy-hafez-0b458523a/'}
+  ]},
   {name:'Arjun Chatha', role:'B.Sc. Student · ESE', period:'2025.02–2026.04', group:'Alumni', image:'/assets/team/ArjunCHATHA.png', email:'arjun.chatha1[at]ucalgary[dot]ca', links:[
     {label:'LinkedIn',url:'https://www.linkedin.com/in/arjun-chatha-0a90452b4/'}
   ]},
@@ -111,7 +113,9 @@ export const alumni: Member[] = [
     {label:'LinkedIn',url:'https://www.linkedin.com/in/yifan-li-ucl/'},
     {label:'Google Scholar',url:'https://scholar.google.com/citations?user=NhLt4FMAAAAJ'}
   ]},
-  {name:'Kanchan Shrestha', role:'Summer B.Sc. Student', period:'2022.05–2022.08', group:'Alumni', affiliation:"Queen's University · NSERC USRA", image:'/assets/team/KanchanSHRESTHA.png', email:'19ks62[at]queensu[dot]ca'},
+  {name:'Kanchan Shrestha', role:'Summer B.Sc. Student', period:'2022.05–2022.08', group:'Alumni', affiliation:"Queen's University · NSERC USRA", image:'/assets/team/KanchanSHRESTHA.png', email:'19ks62[at]queensu[dot]ca', links:[
+    {label:'LinkedIn',url:'https://www.linkedin.com/in/kanshres/'},
+  ]}
   {name:'Jason Nguyen', role:'Summer B.Sc. Student · ESE', period:'2022.05–2022.08', group:'Alumni', image:'/assets/team/JasonNGUYEN.png', email:'jason.nguyen2[at]ucalgary[dot]ca', links:[
     {label:'LinkedIn',url:'https://www.linkedin.com/in/jjasonn-nguyen/'},
   ]}
